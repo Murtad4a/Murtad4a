@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="260" viewBox="0 0 900 260" role="img" aria-labelledby="title desc">
+  <title id="title">PHOSPHOR/01 — system log</title>
+  <desc id="desc">Interests: C, Java, MIPS assembly and PlayStation 2 homebrew. Initial contribution count at profile setup: zero, user-reported, not a live statistic.</desc>
+  <defs>
+    <pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse"><path d="M0 3.5H4" stroke="#0C0810" stroke-opacity=".35"/></pattern>
+    <clipPath id="panel"><rect x="8" y="8" width="884" height="244" rx="13"/></clipPath>
+  </defs>
+  <rect width="900" height="260" rx="17" fill="#0C0810"/>
+  <rect x="8" y="8" width="884" height="244" rx="13" fill="none" stroke="#B784F7" stroke-opacity=".43"/>
+  <g font-family="monospace" fill="#B784F7">
+    <text x="30" y="36" font-size="14" letter-spacing="1.7">SYSTEM LOG / 01</text>
+    <path d="M30 49H870" stroke="#B784F7" stroke-opacity=".45" stroke-dasharray="4 5"/>
+    <text x="30" y="77" font-size="12" letter-spacing="1.5" opacity=".72">LANGUAGES</text>
+    <text x="30" y="111" font-size="26" font-weight="700">C / JAVA / MIPS</text>
+    <text x="30" y="143" font-size="12" letter-spacing="1.5" opacity=".72">CURRENT INTEREST</text>
+    <text x="30" y="175" font-size="21">PS2 HOMEBREW</text>
+    <path d="M495 65V191" stroke="#B784F7" stroke-opacity=".35"/>
+    <text x="519" y="77" font-size="12" letter-spacing="1.5" opacity=".72">INITIAL BOOT RECORD</text>
+    <text x="516" y="137" font-size="51" font-weight="700" letter-spacing="5">0000</text>
+    <text x="519" y="159" font-size="13">CONTRIBUTIONS AT SETUP</text>
+    <text x="519" y="180" font-size="11" opacity=".65">SELF-REPORTED / NOT LIVE</text>
+    <path d="M30 198H870" stroke="#B784F7" stroke-opacity=".45" stroke-dasharray="4 5"/>
+    <circle cx="35" cy="225" r="4.5">
+      <animate attributeName="opacity" values="1;.45;1" dur="2.8s" repeatCount="indefinite"/>
+    </circle>
+    <text x="50" y="230" font-size="15">ORIGIN: ZERO. NOT THE DESTINATION.</text>
+    <text x="867" y="230" text-anchor="end" font-size="12" opacity=".75">BUILD IN PROGRESS</text>
+  </g>
+  <rect x="8" y="8" width="884" height="244" rx="13" fill="url(#scan)" clip-path="url(#panel)" pointer-events="none"/>
+</svg>

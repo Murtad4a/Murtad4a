@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="364" viewBox="0 0 900 364" role="img" aria-labelledby="title desc">
+  <title id="title">Murtd4a — PHOSPHOR/01</title>
+  <desc id="desc">Vintage purple monochrome computer terminal. Computer Science at University of Bahrain, running Fedora Linux.</desc>
+  <defs>
+    <radialGradient id="screen" cx="50%" cy="42%" r="72%">
+      <stop offset="0" stop-color="#B784F7" stop-opacity=".07"/>
+      <stop offset="1" stop-color="#0C0810" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse">
+      <path d="M0 3.5H4" stroke="#0C0810" stroke-opacity=".38"/>
+    </pattern>
+    <filter id="glow" x="-30%" y="-50%" width="160%" height="200%">
+      <feGaussianBlur stdDeviation="3"/>
+    </filter>
+    <clipPath id="glass"><rect x="17" y="17" width="866" height="330" rx="18"/></clipPath>
+  </defs>
+  <rect width="900" height="364" rx="25" fill="#0C0810"/>
+  <rect x="6" y="6" width="888" height="352" rx="22" fill="none" stroke="#B784F7" stroke-opacity=".16"/>
+  <rect x="17" y="17" width="866" height="330" rx="18" fill="#0C0810" stroke="#B784F7" stroke-opacity=".46"/>
+  <g clip-path="url(#glass)">
+    <rect x="17" y="17" width="866" height="330" fill="url(#screen)"/>
+    <g fill="#B784F7" font-family="monospace">
+      <text x="42" y="49" font-size="14" letter-spacing="2">PHOSPHOR/01</text>
+      <text x="857" y="49" text-anchor="end" font-size="12" letter-spacing="1" opacity=".75">MONOCHROME TERMINAL</text>
+      <path d="M42 64H858" stroke="#B784F7" stroke-opacity=".42" stroke-dasharray="4 5"/>
+      <text x="42" y="104" font-size="14" opacity=".78" letter-spacing="1.5">&gt; LOGIN: ACCEPTED</text>
+      <text x="39" y="183" font-size="76" font-weight="700" letter-spacing="5" opacity=".55" filter="url(#glow)">MURTD4A</text>
+      <text x="39" y="183" font-size="76" font-weight="700" letter-spacing="5">MURTD4A</text>
+      <text x="44" y="220" font-size="20" letter-spacing=".4">COMPUTER SCIENCE</text>
+      <text x="44" y="247" font-size="15" opacity=".8">UNIVERSITY OF BAHRAIN</text>
+      <path d="M42 268H858" stroke="#B784F7" stroke-opacity=".42" stroke-dasharray="4 5"/>
+      <text x="44" y="294" font-size="14" opacity=".8">OS: FEDORA LINUX</text>
+      <text x="44" y="322" font-size="17">murtd4a@phosphor:~$</text>
+      <rect x="250" y="306" width="10" height="17" rx="1">
+        <animate attributeName="opacity" values="1;1;0;0;1" keyTimes="0;.48;.5;.98;1" dur="1.25s" repeatCount="indefinite"/>
+      </rect>
+      <circle cx="782" cy="313" r="4" />
+      <text x="855" y="317" text-anchor="end" font-size="12" letter-spacing="1">ONLINE</text>
+    </g>
+    <rect x="17" y="17" width="866" height="330" fill="url(#scan)" pointer-events="none"/>
+  </g>
+</svg>
